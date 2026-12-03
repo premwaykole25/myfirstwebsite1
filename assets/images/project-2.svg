@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" fill="none">
+  <defs>
+    <linearGradient id="p2bg" x1="0" y1="0" x2="640" y2="400" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#042f2e" />
+      <stop offset="100%" stop-color="#0f172a" />
+    </linearGradient>
+    <linearGradient id="p2acc" x1="160" y1="60" x2="480" y2="340" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#14b8a6" />
+      <stop offset="100%" stop-color="#3b82f6" />
+    </linearGradient>
+  </defs>
+  <rect width="640" height="400" fill="url(#p2bg)" />
+  <circle cx="140" cy="90" r="130" fill="#14b8a6" fill-opacity="0.16" />
+  <circle cx="520" cy="320" r="140" fill="#3b82f6" fill-opacity="0.16" />
+
+  <!-- Weather & Analytics Card UI -->
+  <rect x="86" y="56" width="468" height="288" rx="20" fill="#0f172a" stroke="#1e293b" stroke-width="2" />
+  <rect x="116" y="88" width="180" height="224" rx="16" fill="url(#p2acc)" />
+  <circle cx="176" cy="150" r="28" fill="#fef08a" />
+  <path d="M180 166H224C234 166 242 158 242 148C242 138 234 130 224 130C222 130 220 130 218 131C214 120 203 113 191 113C175 113 162 126 162 142C162 155 170 166 180 166Z" fill="#ffffff" fill-opacity="0.9" />
+  <text x="142" y="232" fill="#ffffff" font-family="sans-serif" font-size="42" font-weight="700">24°C</text>
+  <rect x="142" y="254" width="110" height="10" rx="5" fill="#ffffff" fill-opacity="0.65" />
+  <rect x="142" y="274" width="84" height="8" rx="4" fill="#ffffff" fill-opacity="0.45" />
+
+  <!-- Forecast bars -->
+  <rect x="320" y="88" width="204" height="96" rx="14" fill="#1e293b" />
+  <rect x="340" y="108" width="90" height="10" rx="5" fill="#94a3b8" />
+  <path d="M342 162 L374 142 L408 150 L444 124 L496 134" stroke="#2dd4bf" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+
+  <rect x="320" y="202" width="94" height="110" rx="14" fill="#1e293b" />
+  <rect x="338" y="222" width="48" height="10" rx="5" fill="#38bdf8" />
+  <rect x="338" y="246" width="58" height="18" rx="6" fill="#334155" />
+  <rect x="338" y="276" width="42" height="10" rx="5" fill="#64748b" />
+
+  <rect x="430" y="202" width="94" height="110" rx="14" fill="#1e293b" />
+  <rect x="448" y="222" width="48" height="10" rx="5" fill="#2dd4bf" />
+  <rect x="448" y="246" width="58" height="18" rx="6" fill="#334155" />
+  <rect x="448" y="276" width="42" height="10" rx="5" fill="#64748b" />
+</svg>

@@ -1,0 +1,729 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="Personal portfolio of Alex Carter — aspiring frontend developer building clean, responsive, and accessible web experiences."
+  />
+  <title>Alex Carter | Frontend Developer Portfolio</title>
+
+  <!-- Favicon stored in the assets folder -->
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+
+  <!-- Main stylesheet -->
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- Skip link helps keyboard and screen-reader users jump straight to content -->
+  <a class="skip-link" href="#home">Skip to main content</a>
+
+  <!-- ==================== HEADER / NAVIGATION ==================== -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="brand" aria-label="Alex Carter Home">
+        <img src="assets/favicon.svg" alt="" class="brand-logo" width="34" height="34" />
+        <span class="brand-text">Alex<span class="accent-dot">.</span>dev</span>
+      </a>
+
+      <nav class="main-nav" id="main-nav" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#education" class="nav-link">Education</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          type="button"
+          class="icon-btn"
+          id="theme-toggle"
+          aria-label="Switch to light theme"
+          title="Toggle light/dark theme"
+        >
+          <!-- Sun icon (shown in dark mode) -->
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="12" cy="12" r="4" />
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41" stroke-linecap="round" />
+          </svg>
+          <!-- Moon icon (shown in light mode) -->
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </button>
+
+        <button
+          type="button"
+          class="icon-btn nav-toggle"
+          id="nav-toggle"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="main-nav"
+        >
+          <span class="hamburger" aria-hidden="true">
+            <span></span>
+            <span></span>
+            <span></span>
+          </span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ==================== 1. HOME / HERO SECTION ==================== -->
+    <section class="hero section" id="home">
+      <div class="hero-perspective-grid" aria-hidden="true"></div>
+      <div class="hero-glow hero-glow-left" aria-hidden="true"></div>
+      <div class="hero-glow hero-glow-right" aria-hidden="true"></div>
+
+      <!-- Subtle floating 3D wireframe cube accent -->
+      <div class="scene-3d-cube" aria-hidden="true">
+        <div class="cube-3d">
+          <span class="cube-face face-front"></span>
+          <span class="cube-face face-back"></span>
+          <span class="cube-face face-right"></span>
+          <span class="cube-face face-left"></span>
+          <span class="cube-face face-top"></span>
+          <span class="cube-face face-bottom"></span>
+        </div>
+      </div>
+
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="status-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>Open to Junior Frontend Roles &amp; Internships</span>
+          </div>
+
+          <h1 class="hero-title">
+            Hi, I'm <span class="gradient-text">Alex Carter</span>.<br />
+            I build <span class="typed-role" id="typed-role">modern websites</span>
+          </h1>
+
+          <p class="hero-subtitle">
+            A passionate beginner frontend developer crafting clean, responsive, and
+            user-friendly web interfaces using pure HTML, CSS, and JavaScript.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#projects" class="btn btn-primary">
+              <span>Explore Projects</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M5 12h14M13 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </a>
+            <a href="#contact" class="btn btn-secondary">Contact Me</a>
+          </div>
+
+          <dl class="hero-stats">
+            <div class="stat-item">
+              <dt>Projects Built</dt>
+              <dd>3+ Featured</dd>
+            </div>
+            <div class="stat-item">
+              <dt>Core Stack</dt>
+              <dd>HTML · CSS · JS</dd>
+            </div>
+            <div class="stat-item">
+              <dt>Design Approach</dt>
+              <dd>Mobile-First</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="hero-visual reveal reveal-delay-1">
+          <div class="avatar-stage-3d" data-tilt data-tilt-max="12">
+            <div class="avatar-card">
+              <img
+                src="assets/images/avatar.svg"
+                alt="Illustrated portrait of Alex Carter surrounded by HTML, CSS, and JavaScript badges"
+                width="400"
+                height="420"
+              />
+              <span class="float-badge-3d badge-top-left" aria-hidden="true">CSS 3D</span>
+              <span class="float-badge-3d badge-bottom-right" aria-hidden="true">60 FPS UI</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 2. ABOUT SECTION ==================== -->
+    <section class="section section-alt" id="about">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">About Me</span>
+          <h2 class="section-title">Turning curiosity into clean web experiences</h2>
+          <p class="section-desc">
+            Every great website starts with solid fundamentals, clear structure, and attention to the people using it.
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <article class="card about-story reveal">
+            <h3>My Journey</h3>
+            <p>
+              I started learning web development out of curiosity about how websites work behind the
+              scenes. Writing my first HTML page and styling it with CSS made me fall in love with
+              combining logic and visual design.
+            </p>
+            <p>
+              Right now, I focus on mastering semantic HTML5, modern CSS layouts (Flexbox and Grid),
+              and clean vanilla JavaScript before jumping into big frameworks. My goal is to write
+              code that is easy to read, accessible for everyone, and smooth on every screen size.
+            </p>
+
+            <ul class="about-meta">
+              <li>
+                <span class="meta-label">Location</span>
+                <span class="meta-value">Austin, TX (Remote Friendly)</span>
+              </li>
+              <li>
+                <span class="meta-label">Focus</span>
+                <span class="meta-value">Frontend Web Development</span>
+              </li>
+              <li>
+                <span class="meta-label">Currently Learning</span>
+                <span class="meta-value">JavaScript DOM &amp; Web Accessibility</span>
+              </li>
+            </ul>
+          </article>
+
+          <div class="pillars-grid">
+            <article class="card pillar-card reveal reveal-delay-1" data-tilt data-tilt-max="8">
+              <div class="pillar-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <rect x="3" y="4" width="18" height="14" rx="2" />
+                  <path d="M8 21h8M12 18v3" stroke-linecap="round" />
+                </svg>
+              </div>
+              <h3>Responsive First</h3>
+              <p>Layouts tested across phones, tablets, and wide desktops so nothing breaks or overflows.</p>
+            </article>
+
+            <article class="card pillar-card reveal reveal-delay-2" data-tilt data-tilt-max="8">
+              <div class="pillar-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M16 18l6-6-6-6M8 6l-6 6 6 6" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </div>
+              <h3>Clean Code</h3>
+              <p>Organized folders, semantic tags, and small reusable functions that teammates can understand.</p>
+            </article>
+
+            <article class="card pillar-card reveal reveal-delay-1" data-tilt data-tilt-max="8">
+              <div class="pillar-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <circle cx="12" cy="12" r="9" />
+                  <path d="M12 8v4l3 3" stroke-linecap="round" />
+                </svg>
+              </div>
+              <h3>Fast Performance</h3>
+              <p>Zero unnecessary libraries or bloat, resulting in quick page loads and smooth animations.</p>
+            </article>
+
+            <article class="card pillar-card reveal reveal-delay-2" data-tilt data-tilt-max="8">
+              <div class="pillar-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M12 3a4 4 0 1 0 0 8 4 4 0 0 0 0-8zM6 21v-2a4 4 0 0 1 4-4h4a4 4 0 0 1 4 4v2" stroke-linecap="round" />
+                </svg>
+              </div>
+              <h3>Accessible UI</h3>
+              <p>Keyboard navigation, readable color contrast, and clear labels for assistive tools.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 3. SKILLS SECTION ==================== -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Skills</span>
+          <h2 class="section-title">Technologies &amp; fundamentals I practice</h2>
+          <p class="section-desc">
+            A focused toolkit built around strong core web standards and practical problem solving.
+          </p>
+        </div>
+
+        <div class="skills-grid">
+          <article class="card skill-group reveal" data-tilt data-tilt-max="7">
+            <div class="skill-group-head">
+              <h3>Frontend Core</h3>
+              <span class="badge">Daily Stack</span>
+            </div>
+
+            <div class="skill-list">
+              <div class="skill-item">
+                <div class="skill-label">
+                  <span>HTML5 &amp; Semantic Markup</span>
+                  <span class="skill-percent">90%</span>
+                </div>
+                <div class="skill-track" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100" aria-label="HTML5 proficiency">
+                  <div class="skill-fill" data-level="90"></div>
+                </div>
+              </div>
+
+              <div class="skill-item">
+                <div class="skill-label">
+                  <span>CSS3, Flexbox &amp; Grid</span>
+                  <span class="skill-percent">85%</span>
+                </div>
+                <div class="skill-track" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100" aria-label="CSS3 proficiency">
+                  <div class="skill-fill" data-level="85"></div>
+                </div>
+              </div>
+
+              <div class="skill-item">
+                <div class="skill-label">
+                  <span>JavaScript (ES6+ &amp; DOM)</span>
+                  <span class="skill-percent">78%</span>
+                </div>
+                <div class="skill-track" role="progressbar" aria-valuenow="78" aria-valuemin="0" aria-valuemax="100" aria-label="JavaScript proficiency">
+                  <div class="skill-fill" data-level="78"></div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="card skill-group reveal reveal-delay-1" data-tilt data-tilt-max="7">
+            <div class="skill-group-head">
+              <h3>UI &amp; Craft</h3>
+              <span class="badge">Design</span>
+            </div>
+
+            <div class="skill-list">
+              <div class="skill-item">
+                <div class="skill-label">
+                  <span>Responsive Web Design</span>
+                  <span class="skill-percent">88%</span>
+                </div>
+                <div class="skill-track" role="progressbar" aria-valuenow="88" aria-valuemin="0" aria-valuemax="100" aria-label="Responsive Web Design proficiency">
+                  <div class="skill-fill" data-level="88"></div>
+                </div>
+              </div>
+
+              <div class="skill-item">
+                <div class="skill-label">
+                  <span>CSS Transitions &amp; Keyframes</span>
+                  <span class="skill-percent">80%</span>
+                </div>
+                <div class="skill-track" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100" aria-label="CSS Transitions proficiency">
+                  <div class="skill-fill" data-level="80"></div>
+                </div>
+              </div>
+
+              <div class="skill-item">
+                <div class="skill-label">
+                  <span>Web Accessibility (A11y)</span>
+                  <span class="skill-percent">82%</span>
+                </div>
+                <div class="skill-track" role="progressbar" aria-valuenow="82" aria-valuemin="0" aria-valuemax="100" aria-label="Web Accessibility proficiency">
+                  <div class="skill-fill" data-level="82"></div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="card skill-group reveal reveal-delay-2" data-tilt data-tilt-max="7">
+            <div class="skill-group-head">
+              <h3>Tools &amp; Workflow</h3>
+              <span class="badge">Productivity</span>
+            </div>
+
+            <div class="skill-list">
+              <div class="skill-item">
+                <div class="skill-label">
+                  <span>VS Code &amp; Browser DevTools</span>
+                  <span class="skill-percent">86%</span>
+                </div>
+                <div class="skill-track" role="progressbar" aria-valuenow="86" aria-valuemin="0" aria-valuemax="100" aria-label="VS Code and DevTools proficiency">
+                  <div class="skill-fill" data-level="86"></div>
+                </div>
+              </div>
+
+              <div class="skill-item">
+                <div class="skill-label">
+                  <span>Git &amp; GitHub</span>
+                  <span class="skill-percent">75%</span>
+                </div>
+                <div class="skill-track" role="progressbar" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100" aria-label="Git and GitHub proficiency">
+                  <div class="skill-fill" data-level="75"></div>
+                </div>
+              </div>
+
+              <div class="skill-item">
+                <div class="skill-label">
+                  <span>Cross-Device Testing</span>
+                  <span class="skill-percent">80%</span>
+                </div>
+                <div class="skill-track" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100" aria-label="Cross-Device Testing proficiency">
+                  <div class="skill-fill" data-level="80"></div>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 4. EDUCATION SECTION ==================== -->
+    <section class="section section-alt" id="education">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Education</span>
+          <h2 class="section-title">Academic background &amp; milestones</h2>
+          <p class="section-desc">
+            Structured learning paired with hands-on projects to build real engineering habits.
+          </p>
+        </div>
+
+        <ol class="timeline">
+          <li class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <article class="card timeline-card">
+              <div class="timeline-top">
+                <span class="timeline-date">2022 – 2026</span>
+                <span class="badge">Degree</span>
+              </div>
+              <h3>B.S. in Computer Science</h3>
+              <p class="timeline-place">State University of Technology</p>
+              <p>
+                Focused on web engineering, user interface design, data structures, and software
+                craftsmanship. Active member of the Web Builders Student Club.
+              </p>
+            </article>
+          </li>
+
+          <li class="timeline-item reveal reveal-delay-1">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <article class="card timeline-card">
+              <div class="timeline-top">
+                <span class="timeline-date">2025</span>
+                <span class="badge">Certificate</span>
+              </div>
+              <h3>Responsive Web Design &amp; Modern JavaScript</h3>
+              <p class="timeline-place">Frontend Mastery Track</p>
+              <p>
+                Completed 300+ hours of practical exercises covering CSS Grid, Flexbox, DOM
+                manipulation, form validation, and accessibility best practices.
+              </p>
+            </article>
+          </li>
+
+          <li class="timeline-item reveal reveal-delay-2">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <article class="card timeline-card">
+              <div class="timeline-top">
+                <span class="timeline-date">2020 – 2022</span>
+                <span class="badge">Foundation</span>
+              </div>
+              <h3>High School Diploma — Science &amp; Computing</h3>
+              <p class="timeline-place">Oakridge STEM Academy</p>
+              <p>
+                Built my very first static HTML pages, participated in regional coding challenges,
+                and discovered a passion for interactive design.
+              </p>
+            </article>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ==================== 5. PROJECTS SECTION ==================== -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Projects</span>
+          <h2 class="section-title">Featured work built from scratch</h2>
+          <p class="section-desc">
+            Filter by category or open any project card to inspect what I built and learned.
+          </p>
+        </div>
+
+        <!-- Category filter bar -->
+        <div class="filter-bar reveal" role="group" aria-label="Filter projects by category">
+          <button type="button" class="filter-btn active" data-filter="all">All Projects</button>
+          <button type="button" class="filter-btn" data-filter="web-app">Web App</button>
+          <button type="button" class="filter-btn" data-filter="api-data">API &amp; Data</button>
+          <button type="button" class="filter-btn" data-filter="ui-design">UI / Design</button>
+        </div>
+
+        <div class="projects-grid" id="projects-grid">
+          <article class="card project-card reveal" data-category="web-app" data-tilt data-tilt-max="8">
+            <div class="project-thumb">
+              <img
+                src="assets/images/project-1.svg"
+                alt="Preview illustration of the TaskFlow Planner dashboard"
+                width="640"
+                height="400"
+              />
+              <span class="project-cat">Web App</span>
+            </div>
+            <div class="project-body">
+              <h3>TaskFlow Planner</h3>
+              <p>
+                A daily productivity dashboard with task creation, completion progress ring, and
+                persistent browser storage using localStorage.
+              </p>
+              <ul class="tag-list">
+                <li>HTML5</li>
+                <li>CSS Grid</li>
+                <li>JavaScript</li>
+              </ul>
+              <button
+                type="button"
+                class="btn btn-outline project-detail-btn"
+                data-project="taskflow"
+              >
+                View Case Study
+              </button>
+            </div>
+          </article>
+
+          <article class="card project-card reveal reveal-delay-1" data-category="api-data" data-tilt data-tilt-max="8">
+            <div class="project-thumb">
+              <img
+                src="assets/images/project-2.svg"
+                alt="Preview illustration of the SkyCast Weather Analytics card interface"
+                width="640"
+                height="400"
+              />
+              <span class="project-cat">API &amp; Data</span>
+            </div>
+            <div class="project-body">
+              <h3>SkyCast Weather Analytics</h3>
+              <p>
+                An interactive weather summary and 5-day trend dashboard featuring unit switching
+                (°C / °F), clean data cards, and responsive layout.
+              </p>
+              <ul class="tag-list">
+                <li>Semantic HTML</li>
+                <li>Flexbox</li>
+                <li>Fetch API</li>
+              </ul>
+              <button
+                type="button"
+                class="btn btn-outline project-detail-btn"
+                data-project="skycast"
+              >
+                View Case Study
+              </button>
+            </div>
+          </article>
+
+          <article class="card project-card reveal reveal-delay-2" data-category="ui-design" data-tilt data-tilt-max="8">
+            <div class="project-thumb">
+              <img
+                src="assets/images/project-3.svg"
+                alt="Preview illustration of the Nova Studio Design System landing page"
+                width="640"
+                height="400"
+              />
+              <span class="project-cat">UI / Design</span>
+            </div>
+            <div class="project-body">
+              <h3>Nova Studio Design System</h3>
+              <p>
+                A modern product landing page and reusable CSS component kit powered by CSS custom
+                properties, smooth hover states, and clean typography.
+              </p>
+              <ul class="tag-list">
+                <li>CSS Variables</li>
+                <li>Animations</li>
+                <li>A11y</li>
+              </ul>
+              <button
+                type="button"
+                class="btn btn-outline project-detail-btn"
+                data-project="nova"
+              >
+                View Case Study
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 6. CONTACT SECTION ==================== -->
+    <section class="section section-alt" id="contact">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Contact</span>
+          <h2 class="section-title">Let's build something together</h2>
+          <p class="section-desc">
+            Have a question, project idea, or junior opportunity? Send a message below.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <aside class="card contact-info reveal">
+            <h3>Direct Channels</h3>
+            <p>
+              I usually reply within 24 hours. Feel free to copy my email or connect on my developer
+              profiles.
+            </p>
+
+            <div class="contact-item">
+              <span class="contact-label">Email</span>
+              <div class="email-copy-row">
+                <a href="mailto:alex.carter.dev@example.com" class="contact-link" id="contact-email">
+                  alex.carter.dev@example.com
+                </a>
+                <button type="button" class="copy-btn" id="copy-email-btn">Copy</button>
+              </div>
+              <span class="copy-feedback" id="copy-feedback" role="status" aria-live="polite"></span>
+            </div>
+
+            <div class="contact-item">
+              <span class="contact-label">Location</span>
+              <span class="contact-value">Austin, Texas · Available Worldwide (Remote)</span>
+            </div>
+
+            <div class="social-row">
+              <a href="#projects" class="social-pill" aria-label="View my portfolio projects">
+                <span>Portfolio</span>
+              </a>
+              <a href="#skills" class="social-pill" aria-label="View my technical skills">
+                <span>Skills</span>
+              </a>
+              <a href="#education" class="social-pill" aria-label="View my education timeline">
+                <span>Education</span>
+              </a>
+            </div>
+          </aside>
+
+          <form class="card contact-form reveal reveal-delay-1" id="contact-form" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name">Full Name</label>
+                <input
+                  type="text"
+                  id="name"
+                  name="name"
+                  placeholder="Jane Doe"
+                  autocomplete="name"
+                  required
+                />
+                <span class="field-error" id="name-error"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="email">Email Address</label>
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  placeholder="jane@example.com"
+                  autocomplete="email"
+                  required
+                />
+                <span class="field-error" id="email-error"></span>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <input
+                type="text"
+                id="subject"
+                name="subject"
+                placeholder="Project collaboration or role inquiry"
+                required
+              />
+              <span class="field-error" id="subject-error"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea
+                id="message"
+                name="message"
+                rows="5"
+                placeholder="Tell me a little about what you're working on..."
+                required
+              ></textarea>
+              <span class="field-error" id="message-error"></span>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-full">
+              <span>Send Message</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </button>
+
+            <div class="form-status" id="form-status" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-copy">
+        &copy; <span id="current-year">2026</span> Alex Carter. Crafted with pure HTML, CSS &amp; JavaScript.
+      </p>
+      <a href="#home" class="footer-top-link">Back to top &uarr;</a>
+    </div>
+  </footer>
+
+  <!-- Floating Back-to-Top Button -->
+  <button
+    type="button"
+    class="back-to-top"
+    id="back-to-top"
+    aria-label="Scroll back to top"
+    title="Back to top"
+  >
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+      <path d="M12 19V5M5 12l7-7 7 7" stroke-linecap="round" stroke-linejoin="round" />
+    </svg>
+  </button>
+
+  <!-- ==================== PROJECT DETAILS MODAL ==================== -->
+  <div
+    class="modal-backdrop"
+    id="project-modal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="modal-title"
+    hidden
+  >
+    <div class="modal-dialog card">
+      <div class="modal-head">
+        <span class="badge" id="modal-category">Category</span>
+        <button type="button" class="icon-btn" id="modal-close" aria-label="Close project details">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M18 6L6 18M6 6l12 12" stroke-linecap="round" />
+          </svg>
+        </button>
+      </div>
+      <img src="" alt="" class="modal-image" id="modal-image" />
+      <h3 id="modal-title">Project Title</h3>
+      <p id="modal-summary" class="modal-summary"></p>
+      <div class="modal-block">
+        <h4>What I Built &amp; Learned</h4>
+        <ul id="modal-highlights" class="modal-highlights"></ul>
+      </div>
+      <div class="modal-block">
+        <h4>Tech Stack</h4>
+        <ul id="modal-tags" class="tag-list"></ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main JavaScript (deferred so HTML parses first) -->
+  <script src="js/main.js" defer></script>
+</body>
+</html>
